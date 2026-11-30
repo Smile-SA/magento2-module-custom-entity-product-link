@@ -8,6 +8,8 @@ All notable changes to this project will be documented in this file.
 - Supported platforms: Magento 2.4.6 and later, Mage-OS 1.0.0 and later (tested up to Magento 2.4.9 and Mage-OS 4.0), PHP 8.1 to 8.5
 - `composer.json` now states it: `php ^8.1` and `magento/framework >=103.0.6` (previously `php ^7.4 || ^8.1` and any `magento/framework` version)
 - Magento 2.4.4 and 2.4.5 are supported by the 1.4.x line, from 1.4.5
+- Speed up the `catalogsearch_fulltext` reindex: the custom entity options of an attribute are loaded once per store view instead of once per indexed option (#65, fixes #61, thanks @hostep)
+- Custom entity names are indexed in the store view being indexed, instead of the current store view
 - CI: static analysis and `setup:di:compile` run on Mage-OS, without Magento credentials
 
 ## [1.4.4] - 2024-02-14
