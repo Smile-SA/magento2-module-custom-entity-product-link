@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.5.1] - Unreleased
+[1.5.1]: https://github.com/Smile-SA/magento2-module-custom-entity-product-link/compare/1.5.0...1.5.1
+
+- Require Elasticsuite 2.11 or later (`smile/elasticsuite ^2.11`, previously `^2.8.0`): earlier Elasticsuite versions do not support Magento 2.4.6 and later
+
 ## [1.5.0] - 2026-11-30
 [1.5.0]: https://github.com/Smile-SA/magento2-module-custom-entity-product-link/compare/1.4.4...1.5.0
 
